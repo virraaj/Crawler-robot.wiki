@@ -14,6 +14,8 @@ Welcome to the Crawler-robot wiki!
 | ValueIteration | [ ] | [x] |
 | rewardsegregation_20 | [ ] | [x] |  
 
+This table shows the functions that are used in Q Learning or Value Iteration program.
+
 ## Error: 
 This program consists of 2 functions.
 Error used in ValueIteration  and  qError used in Q-Learning
