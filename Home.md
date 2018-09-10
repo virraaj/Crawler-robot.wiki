@@ -42,7 +42,11 @@ This function takes the argument as 'n' which is the size of matrix. It returns 
 The arguments of this functions are row, column, size of matrix, Servo gpio's. By using this function, Crawler orient itself to the desired position.
 
 ## ValueIteration:
-This program contains th algorithm of valueiteration which is fuirther used in Valuiteratingpolicy program. 
+This program contains the algorithm of valueiteration which is further used in Valuiteratingpolicy program. 
+
+## rewardsegregation_20:
+The rewardsegregation function uses the Encoder data got from the movement of the Crawler and the generate rewardmatrix function mentioned above to get segregate the reward in its corresponding state. 
+
 
 
 
