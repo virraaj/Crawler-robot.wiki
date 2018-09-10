@@ -3,7 +3,7 @@ Welcome to the Crawler-robot wiki!
 
 | Functions | Q_learning_V3.0 | ValueIteratingPolicy |  
 | ------- | ------------- | ------------------ |   
-| Error | [x] | [x] |
+| qError | [x] | [ ] |
 | Dummy | [x] | [x] |
 | pinSetup | [x] | [x] |
 | update_reward | [x] | [ ] |
@@ -15,9 +15,36 @@ Welcome to the Crawler-robot wiki!
 | rewardsegregation_20 | [ ] | [x] |  
 
 ## Error: 
-Gives the error between the Matrices in th precised format.
+This program consists of 2 functions.
+Error used in ValueIteration  and  qError used in Q-Learning
+Gives the error between the Matrices in the precise format.
 
 ## Dummy:
+The function named generateDummy is defined in this program.  
+
+## pinSetup:
+Here every Hardware pin setup configuration is taken into account.  
+Rpi.GPIO and KY040 are needed here.  
+
+## update_reward:
+This function updates the previous reward.  
+
+## GoToHome:  
+This function takes the crawler arm to the Home position.  
+
+## action_21:
+This program consists of the function named playAction. It takes the action, row, column, size of matrix, Servo gpio's as the arguments. In the output it does the desired action given in terms of row and column numbers.
+
+## generate_rewardmatrix:
+This function takes the argument as 'n' which is the size of matrix. It returns the initial reward matrix with values of None and zeros.
+
+## gotopos:
+The arguments of this functions are row, column, size of matrix, Servo gpio's. By using this function, Crawler orient itself to the desired position.
+
+## ValueIteration:
+This program contains th algorithm of valueiteration which is fuirther used in Valuiteratingpolicy program. 
+
+
 
 
  
