@@ -32,6 +32,7 @@ Learning rate defines how big the effect of current (new) reward is.
 We are using a continuous function learning rate for better results. It depends on the number of times the State Action pair is visited during the operation.
 
     <a href="https://www.codecogs.com/eqnedit.php?latex=\alpha_{k}(s,a))&space;=&space;\frac{1}{k^{\beta&space;}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\alpha_{k}(s,a))&space;=&space;\frac{1}{k^{\beta&space;}}" title="\alpha_{k}(s,a)) = \frac{1}{k^{\beta }}" /></a> ;
+
 where 0.5 < β	≤ 1 and k = number of times the State Action pair is visited and performed
 
 5) Random action selection policy 
