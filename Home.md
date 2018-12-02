@@ -1,20 +1,20 @@
 Welcome to the Crawler-robot wiki!  
 # Structure of Programs
 
-| Functions | Q_learning_V3.0 | ValueIteratingPolicy |  
-| ------- | ------------- | ------------------ |   
-| qError | [x] | [ ] |
-| Dummy | [x] | [x] |
-| pinSetup | [x] | [x] |
-| update_reward | [x] | [ ] |
-| GoToHome | [x] | [ ] |
-| action_21 | [x] | [x] |
-| generate_rewardmatrix | [x] | [ ] |
-| gotopos | [x] | [ ] |
-| ValueIteration | [ ] | [x] |
-| rewardsegregation_20 | [ ] | [x] |  
+| Functions | Q_learning_V3.1 | ValueIteratingPolicy | Q-Lamda Learning  
+| ------- | ------------- | ------------------ | ------------------- |  
+| qError | [x] | [ ] | [x] |
+| Error | [ ] | [x] | [ ] |
+| Dummy | [x] | [x] | [x] |
+| pinSetup | [x] | [x] | [x] |
+| update_reward | [x] | [ ] | [ ] |
+| gotopos | [x] | [ ] | [x] |
+| action_22 | [x] | [x] | [x] |
+| generate_rewardmatrix | [x] | [ ] | [x] |
+| ValueIteration | [ ] | [x] | [ ] |
+| rewardsegregation_20 | [ ] | [x] | [ ] | 
 
-This table shows the functions that are used in Q Learning or Value Iteration program.
+This table shows some main functions that are used in Q Learning or Value Iteration or Q-Lamda learning programs.
 
 ## Error: 
 This program consists of 2 functions.  
@@ -35,11 +35,7 @@ Rpi.GPIO and KY040 are needed here.
 ### update_reward(reward, raw, col, action, diff)     
 The arguments required in this function are reward, row, column, action and difference. This function updates the previous reward.  
 
-## GoToHome:  
-### GoToHome(p, p1):  
-The Servo gpio pins are the argument for this funtion. It takes the crawler arm to the Home position.  
-
-## action_21:
+## action_22:
 ### playAction(action, raw, col, n, p, p1)  
 This program consists of the function named playAction. It takes the action, row, column, size of matrix, Servo gpio's as the arguments. In the output it does the desired action given in terms of row and column numbers.
 
