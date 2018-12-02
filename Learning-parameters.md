@@ -30,7 +30,7 @@ qLamda_V1_2.py --> line number 43.
 4) Learning rate (α):
 Learning rate defines how big the effect of current (new) reward is.
 We are using a continuous function learning rate for better results. It depends on the number of times the State Action pair is visited during the operation.
-https://latex.codecogs.com/gif.latex?%5Cdpi%7B150%7D%20%5Clarge%20%5Calpha%20%3D%20%5Cfrac%7B1%7D%7Bk%5E%7B%5Cbeta%20%7D%7D
+![](<a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{150}&space;\large&space;\alpha&space;=&space;\frac{1}{k^{\beta&space;}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{150}&space;\large&space;\alpha&space;=&space;\frac{1}{k^{\beta&space;}}" title="\large \alpha = \frac{1}{k^{\beta }}" /></a>)
 
 5) Random action selection policy 
 6) Lambda values in Q(λ) algorithm
