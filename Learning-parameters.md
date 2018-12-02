@@ -35,6 +35,24 @@ We are using a continuous function learning rate for better results. It depends 
 
     where 0.5 < β ≤ 1 and k = number of times the State Action pair is visited and performed
 
-   <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/alpha_curve.png" width="500" height="300">
-5) Random action selection policy 
-6) Lambda values in Q(λ) algorithm
+    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/alpha_curve.png" width="500" height="300">
+
+If you wish to change this function you can find it at:
+Q_Learning_V3_1.py --> line number 41 and 255.
+qLamda_V1_2.py --> line number 41 and 249.
+
+5) Random action selection policy:
+To learn optimum policy during dynamic run of Q-Learning and Q(λ)-Learning it is very important to have a good trade off between exploration and exploitation. Therefore we are using two different approaches in case of Q-Learning and Q(λ)-Learning. 
+* For Q-Learning we are using a continuous function which is quantized afterwards. Following equation is used to define nos of deterministic action selection in single episode (iteration).
+
+    <a href="https://www.codecogs.com/eqnedit.php?latex=25(1-\frac{1}{e^{0.05*(interation-2)}})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?25(1-\frac{1}{e^{0.05*(interation-2)}})" title="25(1-\frac{1}{e^{0.05*(interation-2)}})" /></a>
+
+    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/determ_acts.png" width="500" height="300">
+* In Q(λ)-Learning we are simply using epsilon greedy approach for the same which proved itself to be best of its kind. Epsilon greedy with selects best action with probability equals to epsilon and other all actions with uniformly distributed probability of (1-epsilon). To get the best results we are updating epsilon continuously with nos of iterations (actions). To be precise we are using following equation to update the epsilon values:
+    <a href="https://www.codecogs.com/eqnedit.php?latex=(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})&plus;0.1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})&plus;0.1" title="(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})+0.1" /></a>
+
+    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/epsilon.png" width="500" height="300">
+6) Lambda values in Q(λ) algorithm:
+Lambda values can change the behavious of the Q(λ)-Learning algorithm very highly. We are using lambda = 0.5 as prescribed by many professional.
+If you wish to change this constant val you can find it at:
+qLamda_V1_2.py --> line number 42.
