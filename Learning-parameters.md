@@ -19,3 +19,18 @@ When you call the algorithm of your choice you pass the Nos of states as an argu
 * go to line number 40 to change size for Value iteration: you'll see
      valueiteratingpolicy.valueiteratingpolicy(3, p, p1, encoder, ENClast) --> here 3 is Nos of states.
 * in the same file at line number 45 and 55 you can find calling function for Q-Learning and Q(λ)-Learning and there 3 is again Nos of states which can be changed.
+3) discount factor (γ):
+The discount factor accounts for the ratio by which new values on V or Q matrix depend on old values. 0 < γ ≤ 1.
+High discount factor means a slower convergence of algorithm. Also too low discount factor will lead to learn wrong policy. We after experimenting settled down to the value of gamma to be between 0.7 and 0.9.
+if you want to change value of γ you can find it at:
+ValueIteration.py --> line number 21.
+Q_Learning_V3_1.py --> line number 40.
+qLamda_V1_2.py --> line number 43.
+
+4) Learning rate (α):
+Learning rate defines how big the effect of current (new) reward is.
+We are using a continuous function learning rate for better results. It depends on the number of times the State Action pair is visited during the operation.
+(x/(y + z)) \[VerticalSeparator]
+
+5) Random action selection policy 
+6) Lambda values in Q(λ) algorithm
