@@ -49,6 +49,8 @@ To learn optimum policy during dynamic run of Q-Learning and Q(λ)-Learning it i
 
     <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/determ_acts.png" width="500" height="300">
 * In Q(λ)-Learning we are simply using epsilon greedy approach for the same which proved itself to be best of its kind. Epsilon greedy with selects best action with probability equals to epsilon and other all actions with uniformly distributed probability of (1-epsilon). To get the best results we are updating epsilon continuously with nos of iterations (actions). To be precise we are using following equation to update the epsilon values:
+    
+
     <a href="https://www.codecogs.com/eqnedit.php?latex=(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})&plus;0.1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})&plus;0.1" title="(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})+0.1" /></a>
 
     <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/epsilon.png" width="500" height="300">
