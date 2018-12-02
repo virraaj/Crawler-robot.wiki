@@ -35,7 +35,7 @@ We are using a continuous function learning rate for better results. It depends 
 
     where 0.5 < β ≤ 1 and k = number of times the State Action pair is visited and performed
 
-   
+   ![Graphical representation of the equation](https://raw.githubusercontent.com/wiki/square/okhttp/interceptors@2x.png)
 
 5) Random action selection policy 
 6) Lambda values in Q(λ) algorithm
