@@ -37,8 +37,8 @@ We are using a continuous function learning rate for better results. It depends 
 
     <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/alpha_curve.png" width="500" height="300">
 
-    If you wish to change this function you can find it at:
-       Q_Learning_V3_1.py --> line number 41 and 255.
+    If you wish to change this function you can find it at:\
+       Q_Learning_V3_1.py --> line number 41 and 255.\
        qLamda_V1_2.py --> line number 41 and 249.
 
 5) Random action selection policy:
