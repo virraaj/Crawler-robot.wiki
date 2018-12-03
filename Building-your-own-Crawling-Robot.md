@@ -13,7 +13,8 @@ This document will take you through all the procedure of building your own. So g
 
 ***
 
-Great! Now you are just one step from having your own Crawler working.
+Great! Now you are just one step from having your own Crawler working.\
+<a href="https://imageresize.org" target="_blank">Image Resizer</a>
 
 **Third** task is to assemble the crawler. 
 * To give it a start assemble the RasberryPi Zero on the so called main body of the Crawler as shown in the picture below. 
