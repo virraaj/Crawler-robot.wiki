@@ -47,14 +47,18 @@ To learn optimum policy during dynamic run of Q-Learning and Q(λ)-Learning it i
 
     <a href="https://www.codecogs.com/eqnedit.php?latex=25(1-\frac{1}{e^{0.05*(interation-2)}})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?25(1-\frac{1}{e^{0.05*(interation-2)}})" title="25(1-\frac{1}{e^{0.05*(interation-2)}})" /></a>
 
-    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/determ_acts.png" width="500" height="300">
+    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/determ_acts.png" width="500" height="300">\
+If you wish to change this function you can find it at:\
+Q_Learning_V3_1.py --> line number 157 & 185.\
 * In Q(λ)-Learning we are simply using epsilon greedy approach for the same which proved itself to be best of its kind. Epsilon greedy with selects best action with probability equals to epsilon and other all actions with uniformly distributed probability of (1-epsilon). To get the best results we are updating epsilon continuously with nos of iterations (actions). To be precise we are using following equation to update the epsilon values:
     
 
     <a href="https://www.codecogs.com/eqnedit.php?latex=(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})&plus;0.1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})&plus;0.1" title="(\frac{0.9}{e^{0.0005(iteration^{2}-1)}})+0.1" /></a>
 
-    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/epsilon.png" width="500" height="300">
+    <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/epsilon.png" width="500" height="300">\
+If you wish to change this function you can find it at:\
+qLamda_V1_2.py --> line number 162.\
 6) Lambda values in Q(λ) algorithm:
-Lambda values can change the behavious of the Q(λ)-Learning algorithm very highly. We are using lambda = 0.5 as prescribed by many professional.
-If you wish to change this constant val you can find it at:
+Lambda values can change the behavious of the Q(λ)-Learning algorithm very highly. We are using lambda = 0.5 as prescribed by many professional.\
+If you wish to change this constant val you can find it at:\
 qLamda_V1_2.py --> line number 42.
