@@ -26,7 +26,7 @@ Great! Now you are just one step from having your own Crawler working.\
 
 (Pictures..)
 
-* Now attach this wheel assemble to the crawler as shown in figure. (We've used screws to assemble it to crawler)
+* Now attach this wheel assemble to the crawler as shown in figure (We've used screws to assemble it to crawler). Also attach rotary encoder at one end of the assembly.
 
 
 
