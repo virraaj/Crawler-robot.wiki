@@ -1,7 +1,7 @@
 ## Hello and welcome to the Crawler Robot building. 
 We are really excited to release both Software and Hardware of Crawling Robot as Opensource for all the curious and interested person wanting to have one.
 
-<img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_assy2_new.bmp" width="1000" height="550">
+<img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_assy2_new.bmp" width="800" height="450">
 
 This document will take you through all the procedure of building your own. So get ready and hold tight.
 
