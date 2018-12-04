@@ -7,11 +7,11 @@ This document will take you through all the procedure of building your own. So g
 
 ***
 
-**First** thing you need to do is to download the BOM (Bill of Materials) file in the repository and order the listed items from your trusted resources or if you want to use any alternatives from existing stuffs you are good to go just make sure its functionality should at least match that of standard materials suggested here.
+**First** thing you need to do is to download the BOM.xls (Bill of Materials) file in the repository and order the listed items from your trusted resources or if you want to use any alternatives from existing stuffs you are good to go just make sure its functionality should at least match that of standard materials suggested here.
 
 ***
 
-**Second** step is to 3D print the required part. We have provided all the 3D models in the folder "3D Models" in repository. 3D printed parts may have rough surfaces. If you want your crawler to look better then you may add some more allowance to the walls of models and then give it a finished look by filing or machining extra and uneven material from the surfaces. If the holes are rough and uneven please make sure to remove extra material from them in this step itself.\
+**Second** step is to 3D print the required part. We have provided all the 3D models in the folder **"3D_Models"** in repository. And also .stl files are available in **3D_Models/STL 3D** printed parts may have rough surfaces. If you want your crawler to look better then you may add some more allowance to the walls of models and then give it a finished look by filing or machining extra and uneven material from the surfaces. If the holes are rough and uneven please make sure to remove extra material from them in this step itself.\
 <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_Parts.jpeg" width="700" height="500">
 
 
@@ -78,13 +78,12 @@ We have changed arm color to make it look more decent and we have glued a little
 Follow the given circuit diagram and make no mistakes.
 
 That's it!!
-Now you just need to download the folder "Crawler_Programs" from repository and enjoy using it.
+Now you just need to download / clone repository on your RPI board and enjoy using it.
 you can run programs
 1. valueiteratingpolicy.py (for Valueiteration)
 2. Q-learning_v3.1.py (for Q-learning)
 3. qLamda_v1.0.py (Q(λ) learning)\
-individually to test it.
-
+individually to test it. You can find syntax for calling individual programs in **main.py**.
 
 And then just follow simple steps described in "Autorun Stage" page on wiki of the repository to make your Crawler work with out giving commands from command line or running programs individually. Autorun allows you to control your robot just using switches.
 Have fun!!
