@@ -24,10 +24,10 @@ When you call the algorithm of your choice you pass the Nos of states as an argu
 ### 3) discount factor (γ):
 The discount factor accounts for the ratio by which new values on V or Q matrix depend on old values. 0 < γ ≤ 1.
 High discount factor means a slower convergence of algorithm. Also too low discount factor will lead to learn wrong policy. We after experimenting settled down to the value of gamma to be between 0.7 and 0.9.
-if you want to change value of γ you can find it at:
-**ValueIteration.py** --> **line number 21**.
-**Q_Learning_V3_1.py** --> **line number 40**.
-**qLamda_V1_2.py** --> **line number 43**.
+if you want to change value of γ you can find it at: \
+**ValueIteration.py** --> **line number 21**. \
+**Q_Learning_V3_1.py** --> **line number 40**. \
+**qLamda_V1_2.py** --> **line number 43**. 
 
 ### 4) Learning rate (α):
 Learning rate defines how big the effect of current (new) reward is.
