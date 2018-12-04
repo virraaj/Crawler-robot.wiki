@@ -82,7 +82,9 @@ Now you just need to download the folder "Crawler_Programs" from repository and 
 you can run programs
 1. valueiteratingpolicy.py (for Valueiteration)
 2. Q-learning_v3.1.py (for Q-learning)
-3. qLamda_v1.0.py (Q(λ) learning)
-individually to test it.\
+3. qLamda_v1.0.py (Q(λ) learning)\
+individually to test it.
+
+
 And then just follow simple steps described in "Autorun Stage" page on wiki of the repository to make your Crawler work with out giving commands from command line or running programs individually. Autorun allows you to control your robot just using switches.
 Have fun!!
