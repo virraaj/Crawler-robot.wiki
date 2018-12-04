@@ -56,7 +56,7 @@ Now you need to follow the same steps for attaching second arm by keeping in min
 * Now let's attach legs. After which your crawler should look something similar to the one shown in image below.
 
 
-   <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_Leg.jpg" width="500" height="700">
+   <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_Leg.jpeg" width="700" height="400">
 
 
 
@@ -68,6 +68,7 @@ Now you need to follow the same steps for attaching second arm by keeping in min
 We have changed arm color to make it look more decent and we have glued a little sand paper at the working tip of arm2 to avoid slip during operation.
 
 
+  <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_Final.jpeg" width="800" height="400">
 
 ***
 
