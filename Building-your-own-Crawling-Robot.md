@@ -26,7 +26,7 @@ Great! Now you are just one step from having your own Crawler working.\
 
 (Pictures..)
 
-
+* Now attach this wheel assemble to the crawler as shown in figure. (We've used screws to assemble it to crawler)
 
 
 
@@ -36,9 +36,10 @@ Now you need to follow the same steps for attaching second arm by keeping in min
 
 
 (picture)
-* Now let's attach legs and so called wheel assembly to your Crawler so that it can get its the height. After which your crawler should look something similar to the one shown in image below.
+* Now let's attach legs. After which your crawler should look something similar to the one shown in image below.
 
 (picture)
+* Then finally put the battery on top and screw battery cover on top of it. You may need to change the cover design if you are using other battery.
 
 ***
 
