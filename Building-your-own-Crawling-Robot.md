@@ -31,11 +31,12 @@ Great! Now you are just one step from having your own Crawler working.\
 
 
 * You are almost there. You just need to assemble arms of crawler. Now make sure that when you rotate the servo from top to bottom it passes the front side of the robot (i.e arm side and not wheel side). Now you can attach the first arm in its position as shown in picture.
+(picture)
+Now you need to follow the same steps for attaching second arm by keeping in mind that when first arm is in horizontal position second arm should be able to perform its action passing the bottom side.
+
 
 (picture)
 * Now let's attach legs and so called wheel assembly to your Crawler so that it can get its the height. After which your crawler should look something similar to the one shown in image below.
-(picture)
-Now you need to follow the same steps for attaching second arm by keeping in mind that when first arm is in horizontal position second arm should be able to perform its action passing the bottom side.
 
 (picture)
 
