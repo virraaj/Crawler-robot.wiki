@@ -65,7 +65,7 @@ Now you need to follow the same steps for attaching second arm by keeping in min
 * Then finally put the battery on top and screw battery cover on top of it. You may need to change the cover design if you are using other battery.
 
 
-   <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_Battery.jpg" width="700" height="550">
+   <img src="https://raw.githubusercontent.com/wiki/virraaj/Crawler-robot/z_Battery.jpeg" width="730" height="500">
 
 We have changed arm color to make it look more decent and we have glued a little sand paper at the working tip of arm2 to avoid slip during operation.
 
