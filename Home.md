@@ -1,7 +1,7 @@
 Welcome to the Crawler-robot wiki!  
 # Structure of Programs
 
-| Functions | Q_learning_V3.1 | ValueIteratingPolicy | Q-Lamda Learning  
+| Functions | Q_learning_V3.1 | ValueIteratingPolicy | Q- λ Learning  
 | ------- | ------------- | ------------------ | ------------------- |  
 | qError | [x] | [ ] | [x] |
 | Error | [ ] | [x] | [ ] |
@@ -14,12 +14,12 @@ Welcome to the Crawler-robot wiki!
 | ValueIteration | [ ] | [x] | [ ] |
 | rewardsegregation_20 | [ ] | [x] | [ ] | 
 
-This table shows some main functions that are used in Q Learning or Value Iteration or Q-Lamda learning programs.
+This table shows some main functions that are used in Q Learning or Value Iteration or Q- λ learning programs.
 
 ## Error: 
 This program consists of 2 functions.  
 ### error(v1, v2); qError(v1, v2)  
-Error is used in ValueIteration and qError is used in Q-Learning. They take 2 vector matrices as arguments.
+Error is used in ValueIteration and qError is used in Q-Learning and Q- λ learning. They take 2 vector matrices as arguments.
 Gives the sum of squared error between the Matrices in the precise format.
 
 ## Dummy:
