@@ -14,7 +14,7 @@ This makes the Command run when the Pi boots up. Add it before exit0.
 Because this command runs Pi continuously you need to fork the process by using ampersand & at the end of the command. Here, in this case it would be   
 > sudo python /home/pi/Crawler-robot/main.py &  
 
-Adding sudo because this command needs the admin rights because we are also using the process like shut-down over here if needed.        
+Adding sudo because this command needs admin rights because we are also using some processes like shut-down over here if needed.        
 This makes your program run directly on the bootup stage. Hope it works well for you. 
 
 
